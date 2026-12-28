@@ -1,4 +1,4 @@
-```markdown
+
 # Métodos Numéricos: Bisección y Secante
 
 ## Descripción

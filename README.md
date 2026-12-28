@@ -63,8 +63,6 @@ http://localhost:3000
 
 ## Autor
 
-Jeremy Gonzales
-
 ```
-
+Jeremy Gonzales
 ```
